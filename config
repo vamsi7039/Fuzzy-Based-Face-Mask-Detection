@@ -1,0 +1,13 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[user]
+	email = user@example.com
+	name = User
+[remote "origin"]
+	url = https://vamsi7039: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@github.com/vamsi7039/Face-Mask-Detection.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
